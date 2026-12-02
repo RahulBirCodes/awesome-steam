@@ -37,7 +37,7 @@ Help us fill out this section! Check out the [Contribute](@/contribute/_index.md
 - [How an oil refinery works?](https://www.youtube.com/watch?v=hC1PKRmiEvs) - Film made by Shell company in 1950.
 
 ## Civil Engineering
-Help us fill out this section! Check out the [Contribute](@/contribute/_index.md) page.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Free browser-based railway bridge physics simulation with timber, rope, iron, and steel, live stress colours, slow-motion break replays, and 60 levels across 5 railway lines.
 
 ## Electrical Engineering
 - [iLectureOnline Electrical Engineering](http://www.ilectureonline.com/lectures/subject/ENGINEERING/28) - Youtube lectures covering topics in electrical engineering from basic electrical laws to circuitry to fourier transforms.
