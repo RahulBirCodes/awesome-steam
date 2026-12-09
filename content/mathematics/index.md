@@ -25,6 +25,7 @@
 
 ## K-5 Mathematics
 - [eSpark](https://www.esparklearning.com) - Free math lessons, games & activities for K-5.
+- [ihatemath.academy](https://ihatemath.academy/games/) - Free K-4 math games and printable worksheets with answer keys, no sign-in or ads.
 
 ## High School Courses
 
