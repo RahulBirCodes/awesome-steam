@@ -73,7 +73,7 @@ Help us fill out this section! Check out the [Contribute](@/contribute/_index.md
 - [3Blue1Brown: Linear Algebra intuition](https://youtube.com/playlist?list=PL0-GT3co4r2y2YErbmuJw2L5tW4Ew2O5B) - Not a full course, and is intended only to lay the foundation of the intuition. Playlist that animates several linear algebra concepts, making them easier to see. 
 - [Kimberly Brehm's Linear Algebra](https://youtube.com/playlist?list=PLl-gb0E4MII03hiCrZa7YqxUMEeEPmZqK). Full undergrad linear algebra course.
 - [Jim Hefferon's Linear Algebra](https://joshua.smcvt.edu/linearalgebra/). Entirely free linear algebra textbook with solutions.
-- [Martian Academy Learn](https://martianacademy.github.io/learn/) - Free interactive course from school arithmetic to linear algebra, calculus, probability, ML and how LLMs work, with step-by-step visual widgets, practice and in-browser Python.
+- [Martian Academy Learn](https://martianacademy.github.io/learn/) - Free interactive linear algebra course (vectors, matrices, eigenvalues, SVD) that starts from school arithmetic and leads on to machine learning and how large language models work, with step-by-step visual widgets and practice.
 
 ### AP or College Statistics
 - [Khan Academy AP/College Statistics](https://www.khanacademy.org/math/ap-statistics) - Articles, videos, and practice problems on introductory college statistics by Khan Academy.
