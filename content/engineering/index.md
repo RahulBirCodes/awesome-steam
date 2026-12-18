@@ -41,6 +41,7 @@ Help us fill out this section! Check out the [Contribute](@/contribute/_index.md
 
 ## Electrical Engineering
 - [iLectureOnline Electrical Engineering](http://www.ilectureonline.com/lectures/subject/ENGINEERING/28) - Youtube lectures covering topics in electrical engineering from basic electrical laws to circuitry to fourier transforms.
+- [Breadboard Basics by Circuit Quest](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/) - Learn which holes share a metal strip and why moving one lead can bypass a resistor.
 
 ## Industrial Engineering
 Help us fill out this section! Check out the [Contribute](@/contribute/_index.md) page.
