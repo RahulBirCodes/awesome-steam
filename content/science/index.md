@@ -110,6 +110,7 @@
 - [The Physics Aviary](https://www.thephysicsaviary.com) - Interactive physics simulations for topics in AP Physics 1 and 2.
 - [PhET Physics](https://phet.colorado.edu/en/simulations/filter?subjects=physics&type=html,prototype) - Interactive physics simulations for physics topics across different grade levels by PhET from the University of Colorado Boulder.
 - [A Free Particle](https://sites.google.com/view/afreeparticle/interactives?authuser=0) - Collection of interactive physics simulations and games explaining topics in newtonian mechanics by Michael Freeman.
+- [I'm Nene](https://nene.im/) - Free collection of 26 fact-checked science explainers with dual reading levels (5+ and 10+), copperplate cutaway diagrams, and interactive browser-based 3D HTML5 simulators (no sign-up required).
 
 ### Astronomy Simulations
 - [Scale of the Universe](https://scaleofuniverse.com/) - Interactive website to explore the size and scale of objects relative to each other.
