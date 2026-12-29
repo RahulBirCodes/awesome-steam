@@ -100,6 +100,7 @@ Help us fill out this section! Check out the [Contribute](@/contribute/_index.md
 - [GeoGabra](https://www.geogebra.org/?lang=en) - Online 3D graphing calculator.
 - [4th Derivative Calculator](https://calculator-derivative.com/fourth-derivative-calculator) - 4th Derivative Calculator.
 - [Indefinite Integration Calculator](https://calculator-integral.com/indefinite-integral-calculator) - Indefinite Integration Calculator.
+- [LU Factorization Calculator (WowStudents)](https://wowstudents.com/tools/lu-factorization-calculator/) - Free browser-based PA=LU matrix decomposition calculator with exact fractions for linear algebra coursework.
 - [Mathigon](https://mathigon.org/) - Free math courses, lessons, activities, and manipulatives for younger students in elementary and middle school.
 - [Finance Charts](https://www.financecharts.com/pages/5724-retirement-calculators-and-stock-market-tips) - Online tools for every-day finance calculations.
 
