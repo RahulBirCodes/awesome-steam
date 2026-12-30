@@ -110,6 +110,7 @@
 - [The Physics Aviary](https://www.thephysicsaviary.com) - Interactive physics simulations for topics in AP Physics 1 and 2.
 - [PhET Physics](https://phet.colorado.edu/en/simulations/filter?subjects=physics&type=html,prototype) - Interactive physics simulations for physics topics across different grade levels by PhET from the University of Colorado Boulder.
 - [A Free Particle](https://sites.google.com/view/afreeparticle/interactives?authuser=0) - Collection of interactive physics simulations and games explaining topics in newtonian mechanics by Michael Freeman.
+- [Silicon photonics lab book](https://luyan3.github.io/mzi-studio/labs/) - Eight interactive optics experiments on guided waves, interference, spectra and photon pairs.
 
 ### Astronomy Simulations
 - [Scale of the Universe](https://scaleofuniverse.com/) - Interactive website to explore the size and scale of objects relative to each other.
