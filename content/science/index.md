@@ -37,6 +37,7 @@
 
 ### Introduction to Physics
 - [Map of Physics](https://youtu.be/ZihywtixUYo) - Everything we know about physics - and a few things we don't - in a simple map by Dominic Walliman.
+- [Hearing Age Chart](https://kankakustudio.com/hearing/age-chart/) - Chart and graph showing how the typical highest audible frequency changes with age, with links to short browser hearing demonstrations.
 
 ### AP or College Physics 1
 - [Flipping Physics AP Physics 1](https://www.flippingphysics.com/ap-physics-1.html) - Collection of videos exploring concepts and example problems for every topic in AP Physics 1.
